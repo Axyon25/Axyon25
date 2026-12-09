@@ -10,13 +10,13 @@
 <br/>
 
 <img src="https://img.shields.io/badge/Cybersecurity-Engineer-0A66C2?style=flat-square&logo=hackthebox&logoColor=white" alt="Cybersecurity Engineer" />
-<img src="https://img.shields.io/badge/AI-Enthusiast-8A2BE2?style=flat-square&logo=openai&logoColor=white" alt="AI Enthusiast" />
+<img src="https://img.shields.io/badge/AI-Enthusiast-8A2BE2?style=flat-square&logo=openai&logoColor=white" alt="AI Explorer" />
 <img src="https://img.shields.io/badge/Open%20Source-Contributor-2EA44F?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
 <img src="https://img.shields.io/badge/Hackathon-Player-FF6B35?style=flat-square&logo=devpost&logoColor=white" alt="Hackathon" />
 
 <br/><br/>
 
-📨 **For Collaboration / Projects / Anything Else:** [axyon225@gmail.com](mailto:axyon225@gmail.com) 🧡🤍💚
+📨 **For Collaboration / Projects / Anything Else:** [atoonixabhijit123@gmail.com](mailto: atoonixabhijit123@gmail.com) 🧡🤍💚
 
 </div>
 
@@ -39,7 +39,7 @@
 | 🙋 **Looking for Help With** | Backend development, databases & integrating AI models into real-world apps |
 | 👀 **Ask Me About** | Collaboration, Tech Support, Cybersecurity, Open Source & Software Development |
 | 😏 **Also Known As** | Abhi • Axy • Aluua |
-| 📫 **How to Reach Me** | [axyon225@gmail.com](mailto:axyon225@gmail.com) |
+| 📫 **How to Reach Me** | [atoonixabhijit123@gmail.com](mailto: atoonixabhijit123@gmail.com) |
 
 </div>
 
@@ -54,7 +54,7 @@
 <a href="https://instagram.com/axyon25"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://linkedin.com/in/abhijit-axyon"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://x.com/Axyon25"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-<a href="mailto:axyon225@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:atoonixabhijit123@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
