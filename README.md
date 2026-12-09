@@ -1,7 +1,7 @@
 <!-- ═══════════════ HEADER BANNER ═══════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Abhijit%20Patra&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Code%20•%20Secure%20•%20Innovate&descSize=22&descAlignY=60" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Abhijit%20Patra&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Code%20|%20Secure%20|%20Innovate&descSize=22&descAlignY=60" width="100%" alt="Header" />
 
 <a href="https://github.com/Axyon25">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%A4%9F%2C+I'm+Abhijit+Patra+(Abhi+%7C+Axy);Cybersecurity+Engineer+%F0%9F%9B%A1%EF%B8%8F;Software+Development+%26+AI+Explorer+%F0%9F%A4%96;Open+Source+Builder+%7C+Hackathon+Lover+%F0%9F%9A%80" alt="Typing SVG" />
