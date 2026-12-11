@@ -10,7 +10,7 @@
 <br/>
 
 <img src="https://img.shields.io/badge/Cybersecurity-Engineer-0A66C2?style=flat-square&logo=hackthebox&logoColor=white" alt="Cybersecurity Engineer" />
-<img src="https://img.shields.io/badge/AI-Enthusiast-8A2BE2?style=flat-square&logo=openai&logoColor=white" alt="AI Explorer" />
+<img src="https://img.shields.io/badge/AI-Explorer-8A2BE2?style=flat-square&logo=openai&logoColor=white" alt="AI Explorer" />
 <img src="https://img.shields.io/badge/Open%20Source-Contributor-2EA44F?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="Open Source" />
 <img src="https://img.shields.io/badge/Hackathon-Player-FF6B35?style=flat-square&logo=devpost&logoColor=white" alt="Hackathon" />
 
