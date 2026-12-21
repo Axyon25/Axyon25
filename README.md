@@ -1,7 +1,7 @@
 <!-- ═══════════════ HEADER BANNER ═══════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Abhijit%20Patra&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Code%20•%20Secure%20•%20Innovate&descSize=22&descAlignY=60" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Abhijit%20Patra&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Code%20%E2%80%A2%20Secure%20%E2%80%A2%20Innovate&descSize=22&descAlignY=60" width="100%" alt="Header" />
 
 <a href="https://github.com/Axyon25">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%A4%9F%2C+I'm+Abhijit+Patra+(Abhi+%7C+Axy);Cybersecurity+Engineer+%F0%9F%9B%A1%EF%B8%8F;Software+Development+%26+AI+Explorer+%F0%9F%A4%96;Open+Source+Builder+%7C+Hackathon+Lover+%F0%9F%9A%80" alt="Typing SVG" />
@@ -91,11 +91,10 @@
 
 ## 📊 GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=Axyon25&theme=dark&show_icons=true&include_all_commits=true&hide_border=false" alt="GitHub Stats" height="170" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Axyon25&theme=dark&layout=compact&hide_border=false" alt="Top Languages" height="170" />
-
-<br/>
+<table align="center">
+<img align="top" hspace="6" src="https://github-readme-stats.vercel.app/api?username=Axyon25&theme=dark&show_icons=true&hide_border=false&card_width=420&line_height=21" alt="GitHub Stats" width="420" />
+<img align="top" hspace="6" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Axyon25&theme=dark&layout=compact&hide_border=false&card_width=420" alt="Top Languages" width="420" />
+</table>
 
 <img src="https://streak-stats.demolab.com/?user=Axyon25&theme=dark&hide_border=false" alt="GitHub Streak" />
 
@@ -125,7 +124,5 @@
 <br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="Footer" />
-
-<sub>Proudly created with <a href="https://gprm.itsvg.in">GPRM</a></sub>
 
 </div>
