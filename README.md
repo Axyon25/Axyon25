@@ -92,11 +92,11 @@
 ## 📊 GitHub Stats
 
 <table align="center">
-<img align="top" hspace="6" src="https://github-readme-stats.vercel.app/api?username=Axyon25&theme=dark&show_icons=true&hide_border=false&card_width=420&line_height=21" alt="GitHub Stats" width="420" />
-<img align="top" hspace="6" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Axyon25&theme=dark&layout=compact&hide_border=false&card_width=420" alt="Top Languages" width="420" />
+<img align="top" hspace="7" src="https://github-readme-stats.vercel.app/api?username=Axyon25&theme=dark&show_icons=true&hide_border=false&card_width=420&line_height=21" alt="GitHub Stats" width="420" />
+<img align="top" hspace="7" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Axyon25&theme=dark&layout=compact&hide_border=false&card_width=420" alt="Top Languages" width="420" />
 </table>
 
-<img src="https://streak-stats.demolab.com/?user=Axyon25&theme=dark&hide_border=false" alt="GitHub Streak" />
+<img hspace="7" src="https://streak-stats.demolab.com/?user=Axyon25&theme=dark&hide_border=false" alt="GitHub Streak" />
 
 <br/><br/>
 
