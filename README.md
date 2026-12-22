@@ -91,14 +91,17 @@
 
 ## 📊 GitHub Stats
 
-<table align="center">
-<img align="top" hspace="11" src="https://github-readme-stats.vercel.app/api?username=Axyon25&theme=dark&show_icons=true&hide_border=false&card_width=420&line_height=21" alt="GitHub Stats" width="420" />
-<img align="top" hspace="11" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Axyon25&theme=dark&layout=compact&hide_border=false&card_width=420" alt="Top Languages" width="420" />
-</table>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Axyon25&theme=dark&show_icons=true&hide_border=false&card_width=495" alt="GitHub Stats" width="495" />
+</p>
 
-<img hspace="7" src="https://streak-stats.demolab.com/?user=Axyon25&theme=dark&hide_border=false" alt="GitHub Streak" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Axyon25&theme=dark&layout=compact&hide_border=false&card_width=495" alt="Top Languages" width="495" />
+</p>
 
-<br/><br/>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Axyon25&theme=dark&hide_border=false" alt="GitHub Streak" width="495" />
+</p>
 
 ### 🐍 Contribution Snake
 
